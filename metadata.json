@@ -1,0 +1,6 @@
+{
+  "name": "Sunrise Family Clinic — Dr. Rohan Verma",
+  "description": "Family physician and diabetes care clinic in Green Valley, Sample City led by Dr. Rohan Verma (MBBS, MD Medicine, Diploma in Diabetes).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
